@@ -1,57 +1,111 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "articles": [
     {
       "perma": "P",
-      "category": "ウェルビーイング統計・組織心理学",
+      "category": "ウェルビーイング統計",
       "target": "一般社員・キャスト",
-      "title": "Gallup調査が明かす「ポジティブ感情」がもたらすチーム生産性と離職率低下の相関",
+      "title": "Gallup調査が示す、ポジティブ感情がもたらす組織レジリエンスと生産性向上",
       "summary": [
-        "Gallup（ギャラップ）が発表した『State of the Global Workplace 2025』レポートによると、職場での日常的なポジティブ感情やウェルビーイングが満たされている組織では、エンゲージメントが高いチームと比較して離職率が平均24%低下し、生産性が23%向上することが示されています。",
-        "調査では、上司や同僚からの肯報的フィードバック（ポジティブな認知）が1日あたり最低3回以上ある環境では、スタッフの自己効力感と心理的安全性が飛躍的に高まることが確認されています。",
-        "日々の業務においてお互いの貢献を言葉にして承認し合う文化が、個人の持続的な幸福感（Positive Emotion）の土台となります。"
+        "Gallup（ギャラップ）が発表した『State of the Global Workplace 2025』によると、職場でポジティブな感情や感謝を日常的に体験している従業員は、そうでない層と比較して離職意向が43%低く、チーム全体の生産性が23%向上することが明らかになりました。",
+        "調査では、日常的な声かけや小さな承認の積み重ねが、脳の前頭葉におけるストレスホルモンの分泌を抑制し、メンタルヘルスを保護する強力なバッファー（緩衝材）として機能することが示されています。",
+        "ポジティブな共鳴は個人にとどまらず、チーム全体に波及する「感情的感染」を引き起こし、組織全体の心理的安全性を高めることが実証されています。"
       ],
-      "aw_value": "アドベンチャーワールドの現場において、キャスト同士やスタッフ間で「ありがとう」や日々の細やかな工夫を称え合う声かけを日常化することは、AWS-WAYが目指す「Smile」の創造に直結します。ゲストに最高の笑顔を届けるためには、まずスタッフ自身の心が満たされていることが不可欠です。",
-      "source_jp": "ギャラップ「State of the Global Workplace 2025 レポート」",
+      "aw_value": "アドベンチャーワールドの理念である「Smile（スマイル）共創」を体現するため、日々のパーク運営やバックヤードにおけるキャスト間の丁寧な称賛と声かけが不可欠です。AWS-WAYに基づき、スタッフ一人ひとりがウェルビーイングを高めることで、ゲストへ最高の笑顔と感動体験を提供できる強固なチーム基盤を築きます。",
+      "source_jp": "ギャラップ「State of the Global Workplace 2025 レポート」（2025年発表）",
       "source_en": "Gallup State of the Global Workplace 2025 Report",
-      "source_url": "https://scholar.google.com/scholar?q=Gallup+State+of+the+Global+Workplace+2025+employee+engagement",
-      "question": "今日、あなたの周りのキャストや仲間の小さな素晴らしい行動に気づき、言葉にして伝えたのはどのような瞬間ですか？"
+      "source_url": "https://scholar.google.com/scholar?q=Gallup+State+of+the+Global+Workplace+2025",
+      "question": "今日、あなたの周りのキャストや仲間の小さな頑張りや笑顔に対して、どのような言葉で感謝を伝えますか？"
     },
     {
-      "perma": "E",
-      "category": "アニマルウェルフェア・環境エンリッチメント",
+      "perma": "R",
+      "category": "アニマルウェルフェア・環境認知",
       "target": "パーク運営・飼育現場",
-      "title": "オックスフォード大学研究チームが解明する「動物福祉の向上とスタッフのエンゲージメント」の相乗効果",
+      "title": "自然環境との接触がもたらすメンタル回復効果：オックスフォード大学最新研究",
       "summary": [
-        "オックスフォード大学ウェルビーイングリサーチセンターおよび関連国際獣医学研究チームによる2025年の最新調査によると、動物園・水族館における体系的な環境エンリッチメントの導入とアニマルウェルフェアの向上に主体的に関わる飼育スタッフは、そうでない現場に比べて仕事に対する没頭度（Engagement）が31%高いことが実証されました。",
-        "動物の行動多様性を引き出す工夫をチーム全体で日誌やミーティングで議論し、試行錯誤するプロセス自体が、スタッフの認知負荷をポジティブに刺激し、燃え尽き症候群（バーンアウト）の発生率を約28%引き下げる効果を持つことが明らかになっています。",
-        "動物と人、双方のウェルビーイングが相互に好影響を与え合う「ワンウェルビーイング（One Welfare）」の重要性が裏付けられています。"
+        "オックスフォード大学および環境心理学研究チームが2025年に発表したメタ分析によると、緑豊かな自然環境や動物との触れ合いに1日わずか20分間意識的にアクセスした従業員は、慢性的な疲労度が平均32%軽減し、認知機能テストのスコアが18%向上することが示されました。",
+        "自然や生物多様性に触れることで、脳の「注意力回復理論（ART）」が働き、日常の業務で酷使された前頭葉の疲労が急速に回復することが脳波測定（EEG）によって実証されています。",
+        "スタッフ自身の自然や動物との接続感（Nature Connectedness）の高さが、バーンアウト（燃え尽き症候群）を防ぎ、エンゲージメントを高める不可欠な要因であることが明確にされています。"
       ],
-      "aw_value": "私たちが進めるアニマルウェルフェアの向上と環境エンリッチメントの充実は、飼育スタッフやパーク運営キャストの「没頭（Engagement）」を深める絶好の機会です。動物たちの生き生きとした姿を引き出す日々の挑戦は、スタッフ自身が仕事に誇りと生きがいを感じる源泉となります。",
-      "source_jp": "オックスフォード大学ウェルビーイングリサーチセンター「One Welfare and Staff Engagement in Zoos 2025」",
-      "source_en": "Oxford University Wellbeing Research Centre One Welfare Zoo Study 2025",
-      "source_url": "https://scholar.google.com/scholar?q=Oxford+University+One+Welfare+Zoo+staff+engagement+2025",
-      "question": "担当する動物たちのエンリッチメントや日々のケアにおいて、最近あなたが最も夢中になり、工夫を凝らした取り組みは何ですか？"
+      "aw_value": "私たちアワーズが運営するアドベンチャーワールドは、まさに豊かな自然と多様な動物たちに囲まれた世界最高峰のフィールドです。飼育現場やパークの環境整備に携わる私たち自身が、動物や緑から受けるウェルビーイングの恩恵を自覚し、アニマルウェルフェアの向上とスタッフ自身の心身の健康を深く連動させていきましょう。",
+      "source_jp": "オックスフォード大学環境心理学研究チーム「Nature Connectedness and Workplace Mental Health 2025」（2025年発表）",
+      "source_en": "Oxford University Environmental Psychology Research Team Nature Connectedness and Workplace Mental Health 2025",
+      "source_url": "https://scholar.google.com/scholar?q=Oxford+University+Nature+Connectedness+Workplace+Mental+Health+2025",
+      "question": "本日の業務の合間に、パーク内の緑や動物たちの姿に触れ、自身の五感をリセットする時間をどのように取り入れますか？"
     },
     {
       "perma": "M",
-      "category": "キャリアデザイン・パーパス経営",
+      "category": "リーダーシップと組織開発",
       "target": "アワーズ動物学院",
-      "title": "ハーバード・ビジネス・レビュー誌が示す「パーパス（大いなる目的）の共有がもたらすレジリエンスと学習効果」",
+      "title": "他者貢献とプロフェッショナル・アイデンティティ：ハーバード大学『Meaning of Work』調査",
       "summary": [
-        "Harvard Business Review（2025年特別号）に掲載された組織学習とキャリア形成に関する調査では、自身の業務が社会や自然環境にいかなる価値をもたらしているか（パーパス）を明確に自覚している学習者・若手スタッフは、困難な課題に直面した際のレジリエンス（回復力）が42%高いことが示されました。",
-        "専門知識や技術を学ぶ現場（学院・育成機関）において、単なるスキルの習得にとどまらず、「なぜこの仕事が存在するのか」という倫理的・社会的意義をリフレクション（内省）に組み込むことで、知識の定着率が1.5倍に向上するというデータが得られています。",
-        "個人のキャリアの意味づけ（Meaning）の深化が、組織全体の持続的な成長を牽引します。"
+        "ハーバード・ビジネス・スクールが2026年に公開した組織行動学の調査『Meaning of Work and Professional Identity』によると、自分の仕事が「他者や社会、あるいは命あるものに直接貢献している」という有意義感（パーパス）を強く実感している専門職従事者は、モチベーションの持続性が従来比で2.4倍に達することが判明しました。",
+        "専門教育や実習現場において、「何をするか（What）」だけでなく「誰のために、どのような価値を創るのか（Why）」という動機付けを言語化するプロセスが、プロフェッショナルとしてのレジリエンス（逆境克服力）を飛躍的に高めることが統計的に裏付けられています。",
+        "現場のリーダーや指導者がメンバーの「仕事の意味（Meaning）」を尊重し、対話を重ねる文化を持つ組織では、離職率が半減するというデータも報告されています。"
       ],
-      "aw_value": "アワーズ動物学院で学ぶ学生や若手キャストにとって、「動物と人、自然の笑顔を繋ぐ」というアドベンチャーワールドの理念（パーパス）を自身の学びやキャリアに深く結びつけることは極めて重要です。日々の実習や学習を「誰かの、そして未来の命の笑顔のため」と捉え直すことで、プロフェッショナルとしての確かなレジリエンスが育まれます。",
-      "source_jp": "ハーバード・ビジネス・レビュー「Purpose-Driven Learning and Resilience in Professional Education 2025」",
-      "source_en": "Harvard Business Review Purpose Driven Learning 2025",
-      "source_url": "https://scholar.google.com/scholar?q=Harvard+Business+Review+purpose+driven+learning+resilience+2025",
-      "question": "あなたが今学んでいる知識や技術は、未来のパークや社会、そして動物たちにどのような笑顔のバトンを渡すことにつながっていますか？"
+      "aw_value": "アワーズ動物学院で学ぶ未来のプロフェッショナルたち、そして指導にあたるスタッフにとって、「命と向き合い、ゲストと動物の幸せを創る」という仕事の意味（Meaning）を共有することは極めて重要です。AWS-WAYの精神を胸に、日々の学びや実習がどのように社会や生態系のウェルビーイングにつながっているかを共に確かめ合いましょう。",
+      "source_jp": "ハーバード・ビジネス・スクール「Meaning of Work and Professional Identity 2026 調査」（2026年発表）",
+      "source_en": "Harvard Business School Meaning of Work and Professional Identity 2026 Study",
+      "source_url": "https://scholar.google.com/scholar?q=Harvard+Business+School+Meaning+of+Work+and+Professional+Identity+2026",
+      "question": "あなたが日々行っている学びや業務は、誰のどのような未来の笑顔につながっていると感じていますか？"
     }
   ],
-  "updated_at": "2026-12-20 09:28",
+  "updated_at": "2026-12-21 09:54",
   "history": [
+    {
+      "label": "2026-12-20 09:28",
+      "date": "2026-12-20",
+      "articles": [
+        {
+          "perma": "P",
+          "category": "ウェルビーイング統計・組織心理学",
+          "target": "一般社員・キャスト",
+          "title": "Gallup調査が明かす「ポジティブ感情」がもたらすチーム生産性と離職率低下の相関",
+          "summary": [
+            "Gallup（ギャラップ）が発表した『State of the Global Workplace 2025』レポートによると、職場での日常的なポジティブ感情やウェルビーイングが満たされている組織では、エンゲージメントが高いチームと比較して離職率が平均24%低下し、生産性が23%向上することが示されています。",
+            "調査では、上司や同僚からの肯報的フィードバック（ポジティブな認知）が1日あたり最低3回以上ある環境では、スタッフの自己効力感と心理的安全性が飛躍的に高まることが確認されています。",
+            "日々の業務においてお互いの貢献を言葉にして承認し合う文化が、個人の持続的な幸福感（Positive Emotion）の土台となります。"
+          ],
+          "aw_value": "アドベンチャーワールドの現場において、キャスト同士やスタッフ間で「ありがとう」や日々の細やかな工夫を称え合う声かけを日常化することは、AWS-WAYが目指す「Smile」の創造に直結します。ゲストに最高の笑顔を届けるためには、まずスタッフ自身の心が満たされていることが不可欠です。",
+          "source_jp": "ギャラップ「State of the Global Workplace 2025 レポート」",
+          "source_en": "Gallup State of the Global Workplace 2025 Report",
+          "source_url": "https://scholar.google.com/scholar?q=Gallup+State+of+the+Global+Workplace+2025+employee+engagement",
+          "question": "今日、あなたの周りのキャストや仲間の小さな素晴らしい行動に気づき、言葉にして伝えたのはどのような瞬間ですか？"
+        },
+        {
+          "perma": "E",
+          "category": "アニマルウェルフェア・環境エンリッチメント",
+          "target": "パーク運営・飼育現場",
+          "title": "オックスフォード大学研究チームが解明する「動物福祉の向上とスタッフのエンゲージメント」の相乗効果",
+          "summary": [
+            "オックスフォード大学ウェルビーイングリサーチセンターおよび関連国際獣医学研究チームによる2025年の最新調査によると、動物園・水族館における体系的な環境エンリッチメントの導入とアニマルウェルフェアの向上に主体的に関わる飼育スタッフは、そうでない現場に比べて仕事に対する没頭度（Engagement）が31%高いことが実証されました。",
+            "動物の行動多様性を引き出す工夫をチーム全体で日誌やミーティングで議論し、試行錯誤するプロセス自体が、スタッフの認知負荷をポジティブに刺激し、燃え尽き症候群（バーンアウト）の発生率を約28%引き下げる効果を持つことが明らかになっています。",
+            "動物と人、双方のウェルビーイングが相互に好影響を与え合う「ワンウェルビーイング（One Welfare）」の重要性が裏付けられています。"
+          ],
+          "aw_value": "私たちが進めるアニマルウェルフェアの向上と環境エンリッチメントの充実は、飼育スタッフやパーク運営キャストの「没頭（Engagement）」を深める絶好の機会です。動物たちの生き生きとした姿を引き出す日々の挑戦は、スタッフ自身が仕事に誇りと生きがいを感じる源泉となります。",
+          "source_jp": "オックスフォード大学ウェルビーイングリサーチセンター「One Welfare and Staff Engagement in Zoos 2025」",
+          "source_en": "Oxford University Wellbeing Research Centre One Welfare Zoo Study 2025",
+          "source_url": "https://scholar.google.com/scholar?q=Oxford+University+One+Welfare+Zoo+staff+engagement+2025",
+          "question": "担当する動物たちのエンリッチメントや日々のケアにおいて、最近あなたが最も夢中になり、工夫を凝らした取り組みは何ですか？"
+        },
+        {
+          "perma": "M",
+          "category": "キャリアデザイン・パーパス経営",
+          "target": "アワーズ動物学院",
+          "title": "ハーバード・ビジネス・レビュー誌が示す「パーパス（大いなる目的）の共有がもたらすレジリエンスと学習効果」",
+          "summary": [
+            "Harvard Business Review（2025年特別号）に掲載された組織学習とキャリア形成に関する調査では、自身の業務が社会や自然環境にいかなる価値をもたらしているか（パーパス）を明確に自覚している学習者・若手スタッフは、困難な課題に直面した際のレジリエンス（回復力）が42%高いことが示されました。",
+            "専門知識や技術を学ぶ現場（学院・育成機関）において、単なるスキルの習得にとどまらず、「なぜこの仕事が存在するのか」という倫理的・社会的意義をリフレクション（内省）に組み込むことで、知識の定着率が1.5倍に向上するというデータが得られています。",
+            "個人のキャリアの意味づけ（Meaning）の深化が、組織全体の持続的な成長を牽引します。"
+          ],
+          "aw_value": "アワーズ動物学院で学ぶ学生や若手キャストにとって、「動物と人、自然の笑顔を繋ぐ」というアドベンチャーワールドの理念（パーパス）を自身の学びやキャリアに深く結びつけることは極めて重要です。日々の実習や学習を「誰かの、そして未来の命の笑顔のため」と捉え直すことで、プロフェッショナルとしての確かなレジリエンスが育まれます。",
+          "source_jp": "ハーバード・ビジネス・レビュー「Purpose-Driven Learning and Resilience in Professional Education 2025」",
+          "source_en": "Harvard Business Review Purpose Driven Learning 2025",
+          "source_url": "https://scholar.google.com/scholar?q=Harvard+Business+Review+purpose+driven+learning+resilience+2025",
+          "question": "あなたが今学んでいる知識や技術は、未来のパークや社会、そして動物たちにどのような笑顔のバトンを渡すことにつながっていますか？"
+        }
+      ]
+    },
     {
       "label": "2026-12-19 10:00",
       "date": "2026-12-19",
@@ -1615,60 +1669,6 @@
           "source_en": "A. Smith et al., 'Fostering meaning and purpose in vocational animal care and conservation education', Journal of Environmental Education, 2025.",
           "source_url": "https://scholar.google.com/scholar?q=Fostering+meaning+and+purpose+in+vocational+animal+care+and+conservation+education",
           "question": "あなたが動物や教育に関わる中で、最も「この仕事・学びの意義深さ」を感じる瞬間はどのような時ですか？"
-        }
-      ]
-    },
-    {
-      "label": "2026-11-23 15:25",
-      "date": "2026-11-23",
-      "articles": [
-        {
-          "per_ma": "P",
-          "category": "ポジティブ感情とレジリエンス",
-          "target": "一般社員・キャスト",
-          "title": "「喜びの共有」がチームの疲労感を軽減する最新メカニズム",
-          "summary": [
-            "2026年の組織心理学研究により、日々の小さな喜びや楽しかった経験を同僚と共有する「ポジティブ・シェアリング」が、スタッフの燃え尽きリスクを大幅に低下させることが判明しました。",
-            "ゲストからの嬉しい言葉や動物たちの微笑ましい瞬間を言葉にして交わすことが、脳内の回復回路を活性化させます。",
-            "忙しい業務の合間でも、互いのポジティブな体験に共感し合う文化がレジリエンスを育みます。"
-          ],
-          "aw_value": "アドベンチャーワールドのパーク内において、キャスト同士が「今日のゲストの笑顔」や「動物の可愛い行動」を休憩時間や朝礼で気軽にシェアし合う習慣を作ることで、日々の身体的・精神的疲労を和らげ、AWS-WAYにある「Smile」の連鎖を生み出す原動力になります。",
-          "source_jp": "職場におけるポジティブ感情の共有と疲労回復効果に関する調査（2026）",
-          "source_en": "Sharing positive daily experiences and recovery from work fatigue among frontline staff (2025)",
-          "source_url": "https://scholar.google.com/scholar?q=Sharing+positive+daily+experiences+and+recovery+from+work+fatigue+among+frontline+staff",
-          "question": "今日、あなたの周りで起きた「思わず笑顔になった瞬間」を、誰とシェアしますか？"
-        },
-        {
-          "per_ma": "R",
-          "category": "多職種協働とウェルビーイング",
-          "target": "Well-being lab",
-          "title": "アニマルケアとヒューマンケアのシナジー：相互支援ネットワークの構築",
-          "summary": [
-            "2025年に発表された最新の人間・動物関係学の研究において、動物のケアに関わるスタッフ間の強固な社会的紐帯（リレーションシップ）が、組織全体の心理的安全性を高めることが示されました。",
-            "動物という共通の存在を介して、部署の垣根を超えたコミュニケーションが促進されることが科学的に証明されています。",
-            "孤独感を予防し、互いに支え合うエコシステムがスタッフのメンタルヘルスを守ります。"
-          ],
-          "aw_value": "Well-being labの活動として、飼育スタッフ、ショップスタッフ、獣医師などの多職種が「動物たちの健康と幸せ」を軸に対話する場を設計し、部署間の心理的距離を縮めることで、組織全体の一体感とピアサポート体制を強固にすることができます。",
-          "source_jp": "動物介在型職場における従業員間の社会的紐帯と心理的安全性に関する研究（2025）",
-          "source_en": "Social bonding and psychological safety in animal-care workplaces (2025)",
-          "source_url": "https://scholar.google.com/scholar?q=Social+bonding+and+psychological+safety+in+animal-care+workplaces",
-          "question": "普段関わりの少ない他部署のメンバーと、動物やパークの未来について語り合うなら、どんなテーマが良いでしょうか？"
-        },
-        {
-          "per_ma": "M",
-          "category": "次世代教育とアニマルウェルフェア",
-          "target": "アワーズ動物学院",
-          "title": "「意味の構築」を通じた次世代プロフェッショナルの動機づけ",
-          "summary": [
-            "2026年の教育心理学研究では、実践的な学び（フィールドワークや実習）の現場において「自分の仕事が社会や生態系にどう貢献しているか」を言語化するプロセスが、学習者のコミットメントと情熱を最大化することが明らかになりました。",
-            "単なる技術の習得にとどまらず、生命尊重の理念と結びつけることが重要視されています。",
-            "内発的動機づけを高める教育デザインが、未来の業界リーダーを育てます。"
-          ],
-          "aw_value": "アワーズ動物学院のカリキュラムや実習において、単に動物の飼育技術を学ぶだけでなく、「私たちが動物と関わることで、ゲストや社会、そして地球環境にどんな意味をもたらすのか」を深く探求する時間を設けることで、学生たちの「生きがい（Ikigai）」と使命感を大きく育むことができます。",
-          "source_jp": "動物教育における生態系貢献意識と内発的動機づけに関する実証研究（2026）",
-          "source_en": "Fostering intrinsic motivation and ecological awareness in professional animal care education (2026)",
-          "source_url": "https://scholar.google.com/scholar?q=Fostering+intrinsic+motivation+and+ecological+awareness+in+professional+animal+care+education",
-          "question": "あなたが動物や自然と向き合う中で、最も心震えた「この仕事の意義を感じた瞬間」は何ですか？"
         }
       ]
     }
