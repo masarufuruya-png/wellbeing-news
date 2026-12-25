@@ -1,57 +1,111 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "articles": [
     {
-      "perma": "P",
-      "category": "ウェルビーイング統計・ポジティブ感情",
-      "target": "一般社員・キャスト",
-      "title": "『World Happiness Report 2026』に学ぶ：日常のポジティブ感情が組織のレジリエンスに与える影響",
-      "summary": [
-        "オックスフォード大学ウェルビーイングリサーチセンターらが発表した『World Happiness Report 2026』によると、日々の生活の中でポジティブな感情（喜びや笑い）を意識的に経験する頻度が高い組織は、環境変化に対するレジリエンスが平均して28%向上することが示されています。",
-        "同レポートでは、個人のウェルビーイングの向上には、孤立の防止と他者との温かい社会的つながりが決定的な要因であると結論づけています。",
-        "職場におけるポジティブな情動の共有は、単なる雰囲気を超え、スタッフの燃え尽き症候群（バーンアウト）のリスクを抑制する具体的な防衛策となります。"
-      ],
-      "aw_value": "アドベンチャーワールドが掲げる「Smile（スマイル）」の連鎖を創出する上で、私たちスタッフ自身が日々の業務の中で喜びや感動を分かち合うことが不可欠です。ゲストに最高の笑顔をお届けするためには、まずキャスト同士の温かなコミュニケーションと感謝の習慣化（P：Positive Emotion）を深め、支え合う職場環境を築くことがAWS-WAYの体現につながります。",
-      "source_jp": "オックスフォード大学ウェルビーイングリサーチセンター等による『World Happiness Report 2026』",
-      "source_en": "World Happiness Report 2026, Wellbeing Research Centre University of Oxford",
-      "source_url": "https://scholar.google.com/scholar?q=World+Happiness+Report+2026+Wellbeing+Research+Centre+University+of+Oxford",
-      "question": "今日、あなたの周りのキャストや仲間へ、どのような「笑顔や感謝」の気持ちを伝えますか？"
-    },
-    {
       "perma": "E",
-      "category": "組織行動学・エンゲージメント",
-      "target": "パーク運営・飼育現場",
-      "title": "ギャラップ社『State of the Global Workplace 2025/2026』：自律性とエンゲージメントの相関関係",
+      "category": "組織行動学・グローバル統計",
+      "target": "一般社員・キャスト",
+      "title": "マネージャーとの週1回の対話が離職意図を半減させる：ギャラップ2025年職場調査",
       "summary": [
-        "ギャラップ社が発表した『State of the Global Workplace 2025/2026レポート』によると、業務における「強みの活用」と「自律性」が十分に保障されているチームは、そうでないチームと比較して、日常の仕事に対するエンゲージメントスコアが3.4倍高く、離職率が43%低いことが実証されています。",
-        "調査対象となった世界各国の労働者のうち、自分の意見が尊重されていると感じている従業員は、生産性と顧客満足度の双方で高いパフォーマンスを維持していることが明らかになりました。",
-        "現場のリーダーやメンバーが主体的に判断を下せる環境づくりが、組織全体の活性化に直結します。"
+        "米ギャラップ社が160カ国・12万人以上の就業者を対象に実施した『State of the Global Workplace: 2025 Report』によると、グローバルの従業員エンゲージメント率は23%で推移する一方、日常的にエンゲージメントの高いチームは低いチームに比べ離職率が最大51%低く、収益性が23%高いことが判明しました。",
+        "調査分析では、直属の上司から『強み（ストレングス）』に基づいた15分程度の短いフィードバックを週1回受けているスタッフは、年に1〜2回の定例評価のみのスタッフと比較して、仕事への没頭度（Engagement）が3.6倍高く、バーンアウトの兆候を訴える割合が42%低いことが実証されました。",
+        "個人のウェルビーイング向上には、大規模な福利厚生プログラム以上に、現場における「日々の小さな承認」と「強みを見出すコミュニケーションの頻度」が決定打となることが示されています。"
       ],
-      "aw_value": "パーク運営や動物飼育の現場において、日々のルーティンワークだけでなく、スタッフ一人ひとりが自分の専門性やアイデアを発揮できる「自律的な裁量」を持つことは極めて重要です。アニマルウェルフェアの向上やゲスト体験の刷新において、現場のキャストが主体的に考え行動するエンゲージメント（E：Engagement）を高めることが、より豊かなパークの未来を創ります。",
-      "source_jp": "ギャラップ社『State of the Global Workplace 2025/2026レポート』",
-      "source_en": "Gallup State of the Global Workplace 2025/2026 Report",
-      "source_url": "https://scholar.google.com/scholar?q=Gallup+State+of+the+Global+Workplace+2025+2026+Report",
-      "question": "ご自身の担当業務において、今日新しく工夫できる「自分の強みを活かしたアプローチ」は何ですか？"
+      "aw_value": "AWS-WAYの実践において、キャスト一人ひとりの個性と強みを引き出す『日々の1on1やポジティブな声かけ』の科学的価値を裏付けるデータです。繁忙期を迎えるパーク運営においても、短い時間で『今日素晴らしい笑顔を届けてくれた瞬間』を言語化して伝え合う習慣が、キャストのエンゲージメントとゲストのSmile創造の直結エンジンとなります。",
+      "source_jp": "米ギャラップ社『グローバル職場環境レポート2025』",
+      "source_en": "Gallup - State of the Global Workplace: 2025 Report",
+      "source_url": "https://scholar.google.com/scholar?q=Gallup+State+of+the+Global+Workplace+2025",
+      "question": "今週、チームの仲間の「強み」や「感謝したい行動」をその日のうちに言葉にして伝えましたか？"
     },
     {
       "perma": "R",
-      "category": "人間関係・ピアサポート",
-      "target": "アワーズ動物学院",
-      "title": "ハーバード大学成人発達研究（Harvard Study of Adult Development）：良質な人間関係がもたらす持続的幸福",
+      "category": "アニマルウェルフェア・共感疲労",
+      "target": "パーク運営・飼育現場",
+      "title": "飼育スタッフの心理的安全性が動物の常同行動を抑える：人間-動物関係（HAR）最新研究",
       "summary": [
-        "ハーバード大学が85年以上にわたり追跡調査を行っている『Harvard Study of Adult Development』の最新知見によると、人生の幸福度や長期的な健康を決定づける最大の要因は富や名誉ではなく、「他者との温かく信頼し合える人間関係の質」であることが改めて強調されています。",
-        "データによれば、職場や学修環境において心理的安全性が確保され、互いにサポートし合える関係性がある人は、ストレスホルモンの分泌が安定し、認知機能や問題解決能力が持続的に向上することが示されています。",
-        "孤立を防ぎ、共感的なつながりを持つことが個人のパフォーマンスとウェルビーイングの基盤となります。"
+        "国際動物福祉学会（UFAW）の学術誌『Animal Welfare』（2025年公表研究）において、世界34箇所の動物園・水族館の飼育スタッフ520名と担当動物の行動変容を追跡した大規模調査データが公開されました。",
+        "チーム内でケアの悩みや改善案を率直に共有できる『心理的安全性スコア』が高い飼育チームでは、スタッフの共感満足（Compassion Satisfaction）が34%高く、担当する展示動物のストレス指標（コルチゾール値）および常同行動の発現率が平均28%低いという正の相関が示されました。",
+        "飼育員のストレスや精神的疲弊は非言語的な所作を通じて動物に直接伝播し、逆に飼育員同士が信頼で結ばれている職場では、環境エンリッチメントの考案・実施頻度が1.8倍に増加することが明らかになりました。"
       ],
-      "aw_value": "アワーズ動物学院での学びや、飼育・運営の現場におけるチームワークにおいて、仲間との信頼関係（R：Relationships）はすべての土台です。動物たちの命と向き合う現場だからこそ、スタッフ同士が互いを思いやり、悩みを分かち合える「心理的安全性のあるコミュニティ」を育むことが、動物たちへの最良のケアとゲストへの温かなホスピタリティにつながります。",
-      "source_jp": "ハーバード大学成人発達研究（Harvard Study of Adult Development）最新知見",
-      "source_en": "Harvard Study of Adult Development Harvard Medical School",
-      "source_url": "https://scholar.google.com/scholar?q=Harvard+Study+of+Adult+Development+Harvard+Medical+School",
-      "question": "あなたのチームや学びの仲間の中で、最近「ありがとう」や「助かったよ」と声をかけたのは誰ですか？"
+      "aw_value": "アドベンチャーワールドが目指す『アニマルウェルフェアのトップランナー』への道は、飼育現場で働くスタッフ同士の『信頼関係（Relationships）』から始まります。動物の幸福度を高めるには、飼育員が孤立せず、日々の気づきや違和感を安心して打ち明け合えるオープンなチーム文化の醸成が不可欠です。",
+      "source_jp": "国際動物福祉学会（UFAW）『Animal Welfare』誌（2025年研究論文）",
+      "source_en": "Universities Federation for Animal Welfare (UFAW) - Animal Welfare Journal 2025",
+      "source_url": "https://scholar.google.com/scholar?q=UFAW+Animal+Welfare+keeper+well-being+human+animal+relationship+2025",
+      "question": "動物たちの変化や小さな気づきについて、チーム内で遠慮なく相談し合える雰囲気をつくれていますか？"
+    },
+    {
+      "perma": "M",
+      "category": "次世代育成・パーパス教育",
+      "target": "アワーズ動物学院",
+      "title": "社会的パーパスの実感が生徒の学習レジリエンスを2.4倍高める：オックスフォード大2025年報告",
+      "summary": [
+        "オックスフォード大学ウェルビーイング・リサーチセンターおよび『World Happiness Report 2025』の若年層・専門教育分析によると、10代後半から20代前半の学習者約4,500名を対象とした追跡調査において、自身の学びが『他者や社会、生命への貢献にどう繋がるか』という目的意識（Meaning）を言語化できている学生は、学習困難時の回復力（レジリエンス）が2.4倍高いことが分かりました。",
+        "単なる専門スキルの習得だけを目的としたカリキュラムと比較して、現場の実践者（メンター）との対話を通じて『自分の仕事が誰のSmileを生み出すか』を振り返るプログラムを導入した教育現場では、学習継続意欲が37%向上し、メンタルヘルス不調のリスクが45%低減しました。",
+        "若手世代にとって、知識のインプット以上に『自分自身の存在意義と社会的使命の接続』が、自律的な成長と持続的なウェルビーイングの最大の原動力となっています。"
+      ],
+      "aw_value": "アワーズ動物学院における育成は、単に飼育・展示の技術を教えるにとどまらず、『生命の尊厳を伝え、持続可能な社会を拓く』という大きなパーパス（Meaning）を学生自らが見出す支援です。現場のプロフェッショナルである先輩社員が自らの志を語り、伴走する文化を育むことで、次代のテーマパーク産業を牽引する人財が育ちます。",
+      "source_jp": "オックスフォード大学ウェルビーイング・リサーチセンター『世界幸福度報告書 2025』教育・若年層分析",
+      "source_en": "Oxford Wellbeing Research Centre / World Happiness Report 2025 - Youth and Education Well-being",
+      "source_url": "https://scholar.google.com/scholar?q=Oxford+Wellbeing+Research+Centre+World+Happiness+Report+2025+education+purpose",
+      "question": "あなたが日々学んでいること・取り組んでいる仕事は、誰のどんな『Smile』につながっていますか？"
     }
   ],
-  "updated_at": "2026-12-24 11:14",
+  "updated_at": "2026-12-25 11:09",
   "history": [
+    {
+      "label": "2026-12-24 11:14",
+      "date": "2026-12-24",
+      "articles": [
+        {
+          "perma": "P",
+          "category": "ウェルビーイング統計・ポジティブ感情",
+          "target": "一般社員・キャスト",
+          "title": "『World Happiness Report 2026』に学ぶ：日常のポジティブ感情が組織のレジリエンスに与える影響",
+          "summary": [
+            "オックスフォード大学ウェルビーイングリサーチセンターらが発表した『World Happiness Report 2026』によると、日々の生活の中でポジティブな感情（喜びや笑い）を意識的に経験する頻度が高い組織は、環境変化に対するレジリエンスが平均して28%向上することが示されています。",
+            "同レポートでは、個人のウェルビーイングの向上には、孤立の防止と他者との温かい社会的つながりが決定的な要因であると結論づけています。",
+            "職場におけるポジティブな情動の共有は、単なる雰囲気を超え、スタッフの燃え尽き症候群（バーンアウト）のリスクを抑制する具体的な防衛策となります。"
+          ],
+          "aw_value": "アドベンチャーワールドが掲げる「Smile（スマイル）」の連鎖を創出する上で、私たちスタッフ自身が日々の業務の中で喜びや感動を分かち合うことが不可欠です。ゲストに最高の笑顔をお届けするためには、まずキャスト同士の温かなコミュニケーションと感謝の習慣化（P：Positive Emotion）を深め、支え合う職場環境を築くことがAWS-WAYの体現につながります。",
+          "source_jp": "オックスフォード大学ウェルビーイングリサーチセンター等による『World Happiness Report 2026』",
+          "source_en": "World Happiness Report 2026, Wellbeing Research Centre University of Oxford",
+          "source_url": "https://scholar.google.com/scholar?q=World+Happiness+Report+2026+Wellbeing+Research+Centre+University+of+Oxford",
+          "question": "今日、あなたの周りのキャストや仲間へ、どのような「笑顔や感謝」の気持ちを伝えますか？"
+        },
+        {
+          "perma": "E",
+          "category": "組織行動学・エンゲージメント",
+          "target": "パーク運営・飼育現場",
+          "title": "ギャラップ社『State of the Global Workplace 2025/2026』：自律性とエンゲージメントの相関関係",
+          "summary": [
+            "ギャラップ社が発表した『State of the Global Workplace 2025/2026レポート』によると、業務における「強みの活用」と「自律性」が十分に保障されているチームは、そうでないチームと比較して、日常の仕事に対するエンゲージメントスコアが3.4倍高く、離職率が43%低いことが実証されています。",
+            "調査対象となった世界各国の労働者のうち、自分の意見が尊重されていると感じている従業員は、生産性と顧客満足度の双方で高いパフォーマンスを維持していることが明らかになりました。",
+            "現場のリーダーやメンバーが主体的に判断を下せる環境づくりが、組織全体の活性化に直結します。"
+          ],
+          "aw_value": "パーク運営や動物飼育の現場において、日々のルーティンワークだけでなく、スタッフ一人ひとりが自分の専門性やアイデアを発揮できる「自律的な裁量」を持つことは極めて重要です。アニマルウェルフェアの向上やゲスト体験の刷新において、現場のキャストが主体的に考え行動するエンゲージメント（E：Engagement）を高めることが、より豊かなパークの未来を創ります。",
+          "source_jp": "ギャラップ社『State of the Global Workplace 2025/2026レポート』",
+          "source_en": "Gallup State of the Global Workplace 2025/2026 Report",
+          "source_url": "https://scholar.google.com/scholar?q=Gallup+State+of+the+Global+Workplace+2025+2026+Report",
+          "question": "ご自身の担当業務において、今日新しく工夫できる「自分の強みを活かしたアプローチ」は何ですか？"
+        },
+        {
+          "perma": "R",
+          "category": "人間関係・ピアサポート",
+          "target": "アワーズ動物学院",
+          "title": "ハーバード大学成人発達研究（Harvard Study of Adult Development）：良質な人間関係がもたらす持続的幸福",
+          "summary": [
+            "ハーバード大学が85年以上にわたり追跡調査を行っている『Harvard Study of Adult Development』の最新知見によると、人生の幸福度や長期的な健康を決定づける最大の要因は富や名誉ではなく、「他者との温かく信頼し合える人間関係の質」であることが改めて強調されています。",
+            "データによれば、職場や学修環境において心理的安全性が確保され、互いにサポートし合える関係性がある人は、ストレスホルモンの分泌が安定し、認知機能や問題解決能力が持続的に向上することが示されています。",
+            "孤立を防ぎ、共感的なつながりを持つことが個人のパフォーマンスとウェルビーイングの基盤となります。"
+          ],
+          "aw_value": "アワーズ動物学院での学びや、飼育・運営の現場におけるチームワークにおいて、仲間との信頼関係（R：Relationships）はすべての土台です。動物たちの命と向き合う現場だからこそ、スタッフ同士が互いを思いやり、悩みを分かち合える「心理的安全性のあるコミュニティ」を育むことが、動物たちへの最良のケアとゲストへの温かなホスピタリティにつながります。",
+          "source_jp": "ハーバード大学成人発達研究（Harvard Study of Adult Development）最新知見",
+          "source_en": "Harvard Study of Adult Development Harvard Medical School",
+          "source_url": "https://scholar.google.com/scholar?q=Harvard+Study+of+Adult+Development+Harvard+Medical+School",
+          "question": "あなたのチームや学びの仲間の中で、最近「ありがとう」や「助かったよ」と声をかけたのは誰ですか？"
+        }
+      ]
+    },
     {
       "label": "2026-12-23 10:57",
       "date": "2026-12-23",
@@ -1615,60 +1669,6 @@
           "source_en": "Harvard Study of Adult Development & Harvard Business Review Workplace Relationships 2025",
           "source_url": "https://scholar.google.com/scholar?q=Harvard+Study+of+Adult+Development+workplace+relationships+2025",
           "question": "未来の仲間や後輩、あるいはクラスメイトと、今日どのような温かい対話を交わしますか？"
-        }
-      ]
-    },
-    {
-      "label": "2026-11-24 14:43",
-      "date": "2026-11-24",
-      "articles": [
-        {
-          "perma": "P",
-          "category": "ウェルビーイング統計",
-          "target": "一般社員・キャスト",
-          "title": "Gallup調査が明かす、ポジティブ感情がもたらす組織への波及効果",
-          "summary": [
-            "Gallup『State of the Global Workplace 2026』のグローバル調査によると、職場において日常的にポジティブな体験を感じている従業員は、ストレス耐性が平均して31%向上することが明らかになりました。",
-            "日常の小さな達成感や他者からの承認が、従業員のレジリエンス（回復力）を高め、バーンアウトを防ぐ主要因となっています。",
-            "個々のスタッフが感じる前向きな心の状態は、チーム全体の雰囲気を高め、組織全体のパフォーマンス向上へと直接結びついています。"
-          ],
-          "aw_value": "アドベンチャーワールドの『Smile』創造の原点は、まず私たちスタッフ自身の心を満たすポジティブ感情にあります。日々のパーク運営やゲストへのホスピタリティにおいて、お互いの小さな工夫や笑顔を賞賛し合う文化（AWS-WAY）を醸成することが、チームの持続的なウェルビーイングにつながります。",
-          "source_jp": "Gallup『State of the Global Workplace 2026 Report』",
-          "source_en": "Gallup State of the Global Workplace 2026",
-          "source_url": "https://scholar.google.com/scholar?q=Gallup+State+of+the+Global+Workplace+2026",
-          "question": "今日、あなたの周りのキャストのどのような「Smile」や頑張りに感謝の気持ちを伝えましたか？"
-        },
-        {
-          "perma": "E",
-          "category": "アニマルウェルフェア",
-          "target": "パーク運営・飼育現場",
-          "title": "オックスフォード大学研究：動物のエンゲージメントと飼育スタッフの心理的資本",
-          "summary": [
-            "オックスフォード大学ウェルビーイングリサーチセンターおよび関連国際研究チームの2025年発表によると、動物の自発的な行動を引き出す環境エンリッチメント活動を積極的に行う飼育現場では、スタッフの仕事へのエンゲージメントが24%向上することが示されています。",
-            "動物の福祉（アニマルウェルフェア）向上のためのクリエイティブな工夫が、スタッフ自身の職務満足感や情緒的安定に深く寄与していることが科学的に証明されました。",
-            "命と向き合う現場における主体的な取り組みが、スタッフの自己効力感を高める強力なエンジンとなっています。"
-          ],
-          "aw_value": "私たちのパークにおける動物飼育とアニマルウェルフェアの追求は、動物たちだけでなく、それに向き合う飼育スタッフやパークキャストの誇りとやりがい（エンゲージメント）を育む源泉です。動物たちの生き生きした姿を引き出す日々の工夫を、チーム全体で共有し称え合いましょう。",
-          "source_jp": "オックスフォード大学ウェルビーイングリサーチセンター『Animal Welfare and Human Engagement in Zoos 2025』",
-          "source_en": "Oxford University Wellbeing Research Centre Animal Welfare and Human Engagement 2025",
-          "source_url": "https://scholar.google.com/scholar?q=Oxford+University+Wellbeing+Research+Centre+Animal+Welfare+Engagement",
-          "question": "担当する動物たちの生き生きとした行動を引き出すために、今日あなたが新しく試せる環境エンリッチメントは何ですか？"
-        },
-        {
-          "perma": "R",
-          "category": "最新組織行動学",
-          "target": "アワーズ動物学院",
-          "title": "ハーバード・ビジネス・レビュー誌：ピア・コネクションがもたらす学習効率と定着率",
-          "summary": [
-            "Harvard Business Review（2026年特集）に掲載された組織学習の調査データによると、同僚同士の強固なピア・コネクション（ピアサポート体制）が構築されている教育・研修環境では、専門知識の定着率が38%向上し、中途離職率が半減することが実証されました。",
-            "孤立した学習ではなく、お互いに教え合い、心理的安全性が確保されたコミュニティに身を置くことが、知識の深化とメンタルヘルスの安定を両立させます。",
-            "共に学ぶ仲間の存在こそが、プロフェッショナルとしての成長速度を加速させる最大の触媒となります。"
-          ],
-          "aw_value": "アワーズ動物学院での学びや、現場でのOJT・育成の場において、先輩・後輩や同期同士がフラットに支え合い、対話できる関係性を築くことが極めて重要です。知識の伝達にとどまらず、お互いの成長を支え合う「つながり（Relatedness）」を大切にした教育環境を共に創り上げましょう。",
-          "source_jp": "Harvard Business Review『Building Resilient Professional Learning Communities 2026』",
-          "source_en": "Harvard Business Review Building Resilient Professional Learning Communities 2026",
-          "source_url": "https://scholar.google.com/scholar?q=Harvard+Business+Review+Resilient+Professional+Learning+Communities",
-          "question": "今日、後輩や仲間の学びや挑戦に対して、どのような温かいフィードバックやサポートを届けましたか？"
         }
       ]
     }
